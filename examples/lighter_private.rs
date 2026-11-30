@@ -71,7 +71,10 @@ async fn main() -> InfraResult<()> {
             p.inst, p.size, p.avg_price, p.margin, p.leverage
         );
     }
-    for o in cli.get_order_history(&inst, None, None, Some(3)).await? {
+    for o in cli
+        .get_order_history(&inst, None, None, None, Some(3))
+        .await?
+    {
         println!(
             "history: order_id={} cli={:?} {:?} {} @ {} filled {} {:?}",
             o.order_id, o.cli_order_id, o.side, o.size, o.price, o.executed_size, o.order_status
