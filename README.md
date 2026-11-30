@@ -1,6 +1,6 @@
 # Perp DEX
 
-Stock-perp DEX venues for [`extrema_infra`](https://github.com/Lqz13Th/extrema_infra) 0.6.
+Stock-perp DEX venues for [`extrema_infra`](https://github.com/Lqz13Th/extrema_infra) 0.7.
 
 - Each venue plugs into infra as an external venue: a `LobWsDecoder` on `Market::Custom(id)` and a client implementing `LobPublicRest` and `LobWebsocket`, laid out like infra's native exchanges.
 - `PerpDexClients` dispatches over every client and infra's `HyperliquidCli`, so one enum covers Hyperliquid builder DEXes (xyz, EntropyIO's io, Kinetiq's mkts, ...) and the venues here.
@@ -33,7 +33,7 @@ Stock-perp DEX venues for [`extrema_infra`](https://github.com/Lqz13Th/extrema_i
 
 ```toml
 [dependencies]
-extrema_infra = { version = "0.6.2", features = ["hyperliquid"] }
+extrema_infra = { version = "0.7", features = ["hyperliquid"] }
 perp_dex = "0.2"
 ```
 
