@@ -19,21 +19,21 @@ documentation = "https://docs.rs/perp_dex"
 description = "Stock-perp DEX venues for extrema_infra."
 
 [dependencies]
-extrema_infra = { version = "0.7.0", features = ["hyperliquid"] }
+extrema_infra = { version = "0.7.2", features = ["hyperliquid"] }
 futures-util = { version = "0.3.34", optional = true }
 base64 = { version = "0.23.1", optional = true }
 goldilocks-crypto = { version = "=0.1.2", optional = true }
 poseidon-hash = { version = "=0.1.4", optional = true }
 reqwest = { version = "0.13.5", features = ["json", "gzip"] }
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
-tracing = "0.1.44"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tracing = "0.1.45"
 
 [dev-dependencies]
 futures-util = "0.3.34"
-tokio = { version = "1.54.1", features = ["full"] }
+tokio = { version = "1.55.0", features = ["full"] }
 tokio-tungstenite = "0.30.0"
-tracing-subscriber = "0.3.23"
+tracing-subscriber = "0.3.24"
 
 [features]
 default = ["all"]
